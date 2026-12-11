@@ -6,7 +6,7 @@ from ingestion import load_pdf
 from chunking import split_documents
 
 emdeddings = HuggingFaceEmbeddings(
-    model_name="sentence-transformers/all-miniLM-L6-v2"
+    model_name="sentence-transformers/all-MiniLM-L6-v2"
 )
 
 documents = load_pdf("src/rag_own_learnings/data/sample.pdf")
