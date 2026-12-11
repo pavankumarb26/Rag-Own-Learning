@@ -1,0 +1,27 @@
+[project]
+name = "rag-own-learnings"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "pavankumarb26", email = "boddepallipavankumar2@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "faiss-cpu>=1.16.1",
+    "langchain>=1.6.0",
+    "langchain-community>=0.4.2",
+    "langchain-groq>=1.2.1",
+    "langchain-text-splitters>=1.2.0",
+    "pypdf>=7.3.1",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+rag-own-learnings = "rag_own_learnings:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
